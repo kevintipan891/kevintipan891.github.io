@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Currículum — Kevin Tipán</title>
+  <meta name="description"
+    content="Currículum de Kevin Tipán, tècnic en Sistemes Microinformàtics i Xarxes i estudiant d'ASIX amb perfil de ciberseguretat.">
+  <meta name="author" content="Kevin Tipán">
+  <meta name="theme-color" content="#08090a">
+
+  <link rel="icon" href="imatges/favicon.png" type="image/png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/cv.css">
+</head>
+
+<body>
+  <a class="salt-contingut" href="#contingut">Salta al contingut principal</a>
+
+  <header class="capcalera">
+    <div class="contenidor capcalera__contenidor">
+      <a href="index.html" class="logo">Kevin Tipán<span>.</span></a>
+
+      <button class="boto-menu" type="button" aria-expanded="false" aria-controls="navegacio-principal">
+        <span class="boto-menu__barres" aria-hidden="true"></span>
+        <span class="boto-menu__text">Menú</span>
+      </button>
+
+      <nav class="navegacio" id="navegacio-principal" aria-label="Navegació principal">
+        <ul>
+          <li><a href="index.html">Inici</a></li>
+          <li><a href="sobre-mi.html">Sobre mi</a></li>
+          <li><a href="projectes.html">Projectes</a></li>
+          <li><a href="galeria.html">Galeria</a></li>
+          <li><a href="contacte.html">Contacte</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contingut">
+    <div class="contenidor cv-accions">
+      <a class="cv-accions__tornar" href="index.html">← Tornar al portafolis</a>
+      <div class="cv-accions__grup">
+        <a class="boto boto--secundari" href="carta.html">Carta de presentació</a>
+        <button class="boto boto--principal" type="button" onclick="window.print()">Imprimir o desar com a PDF</button>
+      </div>
+    </div>
+
+    <article class="doc" aria-labelledby="cv-nom">
+      <header class="doc__capcalera">
+        <div>
+          <p class="doc__kicker">Currículum · 2026</p>
+          <h1 class="doc__nom" id="cv-nom">Kevin Tipán</h1>
+          <p class="doc__rol">Tècnic de sistemes, xarxes i suport informàtic</p>
+        </div>
+        <img class="doc__foto" src="imatges/foto-perfil.jpg" alt="Retrat de Kevin Tipán" width="136" height="136">
+      </header>
+
+      <ul class="doc__contacte">
+        <li>
+          <span>Correu</span>
+          <a href="mailto:kevin.tipan891@gmail.com">kevin.tipan891@gmail.com</a>
+        </li>
+        <li>
+          <span>Telèfon</span>
+          <a href="tel:+34601374080">+34 601 374 080</a>
+        </li>
+        <li>
+          <span>Ubicació</span>
+          <strong>Vilafranca del Penedès, Barcelona</strong>
+        </li>
+      </ul>
+
+      <section class="doc__seccio" aria-labelledby="cv-perfil">
+        <h2 id="cv-perfil">Perfil</h2>
+        <p>
+          Tècnic SMX amb experiència des del 2024 a Equips d'Oficina de Catalunya: reparació d'equips, xarxes, impressores Kyocera i suport al client, presencial i en remot.
+        </p>
+
+        <p>
+          Ara curso el Grau Superior d'ASIX amb perfil de ciberseguretat a l'Institut Eugeni d'Ors: Windows i Linux, xarxes, bases de dades i seguretat.
+        </p>
+
+        <p>
+          Busco un lloc d'administració de sistemes o xarxes on seguir aprenent, amb la feina del taller com a base.
+        </p>
+      </section>
+
+      <section class="doc__seccio" aria-labelledby="cv-experiencia">
+        <h2 id="cv-experiencia">Experiència</h2>
+
+        <div class="doc__entrada">
+          <div class="doc__entrada-cap">
+            <h3>Tècnic de Sistemes Microinformàtics i Xarxes</h3>
+            <p class="doc__data">2024 — 2026</p>
+          </div>
+          <p class="doc__meta">
+            Equips d'Oficina de Catalunya, S.L. <span aria-hidden="true">·</span> Vilafranca del Penedès
+            <span aria-hidden="true">·</span> Serveis informàtics i equipament d'oficina
+          </p>
+          <ul class="doc__llista">
+            <li>Equips a mida: estudio què necessita el client, munto l'ordinador i el deixo llest, amb
+              diagnòstic i reparació de portàtils, mòbils, tauletes i perifèrics.</li>
+            <li>Impressores Kyocera: manteniment i reparació de multifuncions, canvi de peces, actualitzacions
+              de firmware i configuració des de la interfície web.</li>
+            <li>Xarxes i servidors: xarxes locals, usuaris i permisos, còpies de seguretat i serveis DHCP, DNS,
+              FTP i proxy en Windows Server i Linux.</li>
+            <li>Suport: incidències al taller, a casa del client i en remot amb AnyDesk; les tanco i els
+              explico què havia passat perquè no els torni a passar.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="doc__seccio" aria-labelledby="cv-formacio">
+        <h2 id="cv-formacio">Formació</h2>
+
+        <div class="doc__entrada">
+          <div class="doc__entrada-cap">
+            <h3>Grau Superior en Administració de Sistemes Informàtics en Xarxa (ASIX)</h3>
+            <p class="doc__data">2026 — en curs</p>
+          </div>
+          <p class="doc__meta">
+            Institut Eugeni d'Ors <span aria-hidden="true">·</span> Vilafranca del Penedès
+            <span aria-hidden="true">·</span> MECU nivell 3
+          </p>
+          <p>Administració de Windows i Linux, bases de dades, aplicacions web, XML, XSD i JSON, ciberseguretat
+            i hacking ètic.</p>
+        </div>
+
+        <div class="doc__entrada">
+          <div class="doc__entrada-cap">
+            <h3>Grau Mitjà en Sistemes Microinformàtics i Xarxes (SMX)</h3>
+            <p class="doc__data">2024 — 2026</p>
+          </div>
+          <p class="doc__meta">
+            Institut Eugeni d'Ors <span aria-hidden="true">·</span> Vilafranca del Penedès
+            <span aria-hidden="true">·</span> MECU nivell 3
+          </p>
+          <p>Muntatge i manteniment d'equips, xarxes locals i serveis (DHCP, DNS, FTP, HTTP, proxy), Cisco
+            Packet Tracer, WordPress i ofimàtica.</p>
+        </div>
+      </section>
+
+      <section class="doc__seccio" aria-labelledby="cv-competencies">
+        <h2 id="cv-competencies">Competències</h2>
+
+        <div class="doc__grup">
+          <h3 class="doc__grup-titol">Sistemes i xarxes</h3>
+          <ul class="doc__pastilles">
+            <li class="pastilla pastilla--fort">Windows</li>
+            <li class="pastilla pastilla--fort">Windows Server</li>
+            <li class="pastilla pastilla--fort">Linux</li>
+            <li class="pastilla pastilla--fort">Linux Server</li>
+            <li class="pastilla">DHCP</li>
+            <li class="pastilla">DNS</li>
+            <li class="pastilla">FTP</li>
+            <li class="pastilla">Proxy</li>
+            <li class="pastilla">Cisco Packet Tracer</li>
+            <li class="pastilla">VirtualBox</li>
+          </ul>
+        </div>
+
+        <div class="doc__grup">
+          <h3 class="doc__grup-titol">Maquinari i suport</h3>
+          <ul class="doc__pastilles">
+            <li class="pastilla">Reparació de PC</li>
+            <li class="pastilla">Portàtils i mòbils</li>
+            <li class="pastilla">Perifèrics</li>
+            <li class="pastilla pastilla--fort">Impressores Kyocera</li>
+            <li class="pastilla">Suport remot (AnyDesk)</li>
+          </ul>
+        </div>
+
+        <div class="doc__grup">
+          <h3 class="doc__grup-titol">Web, dades i oficina</h3>
+          <ul class="doc__pastilles">
+            <li class="pastilla">HTML</li>
+            <li class="pastilla">CSS</li>
+            <li class="pastilla">JavaScript</li>
+            <li class="pastilla">XML · XSD · JSON</li>
+            <li class="pastilla">WordPress</li>
+            <li class="pastilla">FactuSOL</li>
+            <li class="pastilla">Ofimàtica</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="doc__dades" aria-label="Idiomes, altres dades i disponibilitat">
+        <div>
+          <h3>Idiomes</h3>
+          <p>Llengua materna: català i castellà<br>Anglès: A2</p>
+        </div>
+        <div>
+          <h3>Altres</h3>
+          <p>Carnet B, 6+ anys<br>Referències disponibles</p>
+        </div>
+        <div>
+          <h3>Disponibilitat</h3>
+          <p>Completa, de dilluns a divendres<br>Incorporació immediata</p>
+        </div>
+      </section>
+
+      <p class="doc__nota">
+        Els projectes i la galeria d'aquest portafolis són a
+        <a href="index.html">kevintipan891.github.io</a>.
+      </p>
+    </article>
+  </main>
+
+  <footer class="peu">
+    <div class="contenidor">
+      <p class="peu__legal">
+        © <span id="any-actual">2026</span> Kevin Tipán · Projecte web del mòdul M0373 ·
+        Disseny propi inspirat en la plantilla «Personal» de
+        <a href="https://bootstrapmade.com/" target="_blank" rel="noopener">BootstrapMade</a>.
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kevin Tipán — Tècnic en Sistemes Microinformàtics i Xarxes</title>
+  <meta name="description"
+    content="Portafolis professional de Kevin Tipán, tècnic en Sistemes Microinformàtics i Xarxes i estudiant d'ASIX amb perfil de ciberseguretat a Vilafranca del Penedès.">
+  <meta name="author" content="Kevin Tipán">
+  <meta name="theme-color" content="#08090a">
+
+  <!-- Icona del lloc -->
+  <link rel="icon" href="imatges/favicon.png" type="image/png">
+
+  <!-- Tipografies externes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Full d'estils compartit -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <!-- Enllaç de salt per a la navegació amb teclat -->
+  <a class="salt-contingut" href="#contingut">Salta al contingut principal</a>
+
+  <!-- Capçalera comuna a totes les pàgines -->
+  <header class="capcalera">
+    <div class="contenidor capcalera__contenidor">
+      <a href="index.html" class="logo">Kevin Tipán<span>.</span></a>
+
+      <button class="boto-menu" type="button" aria-expanded="false" aria-controls="navegacio-principal">
+        <span class="boto-menu__barres" aria-hidden="true"></span>
+        <span class="boto-menu__text">Menú</span>
+      </button>
+
+      <nav class="navegacio" id="navegacio-principal" aria-label="Navegació principal">
+        <ul>
+          <li><a href="index.html" aria-current="page">Inici</a></li>
+          <li><a href="sobre-mi.html">Sobre mi</a></li>
+          <li><a href="projectes.html">Projectes</a></li>
+          <li><a href="galeria.html">Galeria</a></li>
+          <li><a href="contacte.html">Contacte</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contingut">
+
+    <!-- ============ Portada ============ -->
+    <section class="hero" aria-labelledby="titol-hero">
+      <div class="contenidor hero__interior">
+        <div class="hero__text">
+          <!-- Disponibilitat: es publicarà quan estigui obert a ofertes. -->
+          <!-- <p class="hero__disponibilitat">Disponible per incorporació immediata</p> -->
+          <p class="hero__rol">Suport tècnic · Sistemes i xarxes · Ciberseguretat</p>
+          <h1 class="hero__nom" id="titol-hero">Kevin Tipán</h1>
+          <p class="hero__especialitat">
+            <span class="sr-only">Soc tècnic SMX amb experiència en taller, tècnic de suport i reparació d'equips, administrador de sistemes i xarxes i estudiant d'ASIX amb perfil de ciberseguretat.</span>
+            <span aria-hidden="true">Soc <span class="typed"
+                data-typed-items="tècnic SMX amb experiència en taller,tècnic de suport i reparació d'equips,administrador de sistemes i xarxes,estudiant d'ASIX amb perfil de ciberseguretat"></span></span>
+          </p>
+          <p class="hero__subtitol">
+            Tècnic SMX amb experiència professional en diagnòstic, reparació d'equips, suport tècnic i
+            administració de sistemes i xarxes. Actualment cursant ASIX amb perfil de ciberseguretat per
+            continuar evolucionant dins del sector IT.
+          </p>
+          <div class="hero__accions">
+            <a class="boto boto--principal" href="cv.html">Descarregar CV</a>
+            <a class="boto boto--secundari" href="contacte.html">Contactar</a>
+          </div>
+        </div>
+
+        <div class="hero__foto">
+          <img src="imatges/foto-perfil.jpg" alt="Retrat de Kevin Tipán amb camisa fosca" width="640" height="960">
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Peu comú a totes les pàgines -->
+  <footer class="peu">
+    <div class="contenidor">
+      <div class="peu__contingut">
+        <div class="peu__bloc">
+          <p class="peu__nom">Kevin Tipán</p>
+          <p>Tècnic en Sistemes Microinformàtics i Xarxes. Estudiant d'ASIX amb perfil de ciberseguretat.</p>
+        </div>
+
+        <div class="peu__bloc">
+          <p class="peu__nom">Navegació</p>
+          <ul class="peu__enllacos">
+            <li><a href="index.html">Inici</a></li>
+            <li><a href="sobre-mi.html">Sobre mi</a></li>
+            <li><a href="projectes.html">Projectes</a></li>
+            <li><a href="galeria.html">Galeria</a></li>
+            <li><a href="contacte.html">Contacte</a></li>
+          </ul>
+        </div>
+
+        <div class="peu__bloc">
+          <p class="peu__nom">Contacte</p>
+          <p><a href="mailto:kevin.tipan891@gmail.com">kevin.tipan891@gmail.com</a></p>
+          <p><a href="tel:+34601374080">+34 601 374 080</a></p>
+          <p>Vilafranca del Penedès (08720), Barcelona</p>
+        </div>
+      </div>
+
+      <p class="peu__legal">
+        © <span id="any-actual">2026</span> Kevin Tipán · Projecte web del mòdul M0373 ·
+        Disseny propi inspirat en la plantilla «Personal» de
+        <a href="https://bootstrapmade.com/" target="_blank" rel="noopener">BootstrapMade</a>.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Efecte d'escriptura de la portada (llibreria inclosa a la plantilla Personal) -->
+  <script src="js/vendor/typed.umd.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

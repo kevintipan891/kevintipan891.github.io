@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeria — Kevin Tipán</title>
+  <meta name="description"
+    content="Imatges dels projectes de Kevin Tipán: la portada d'aquest portafolis i la topologia de xarxa amb VLANs del projecte de síntesi de SMX.">
+  <meta name="author" content="Kevin Tipán">
+  <meta name="theme-color" content="#08090a">
+
+  <link rel="icon" href="imatges/favicon.png" type="image/png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <a class="salt-contingut" href="#contingut">Salta al contingut principal</a>
+
+  <header class="capcalera">
+    <div class="contenidor capcalera__contenidor">
+      <a href="index.html" class="logo">Kevin Tipán<span>.</span></a>
+
+      <button class="boto-menu" type="button" aria-expanded="false" aria-controls="navegacio-principal">
+        <span class="boto-menu__barres" aria-hidden="true"></span>
+        <span class="boto-menu__text">Menú</span>
+      </button>
+
+      <nav class="navegacio" id="navegacio-principal" aria-label="Navegació principal">
+        <ul>
+          <li><a href="index.html">Inici</a></li>
+          <li><a href="sobre-mi.html">Sobre mi</a></li>
+          <li><a href="projectes.html">Projectes</a></li>
+          <li><a href="galeria.html" aria-current="page">Galeria</a></li>
+          <li><a href="contacte.html">Contacte</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contingut">
+
+    <section class="seccio seccio--capcalera" aria-labelledby="titol-galeria">
+      <div class="contenidor">
+        <p class="seccio__etiqueta">Portafolis · M0373</p>
+        <h1 class="seccio__titol" id="titol-galeria">Galeria</h1>
+        <p class="seccio__entrada">
+          Imatges dels projectes, de la més recent a la més antiga. Clica una imatge per veure-la sencera
+          i passar d'una a l'altra amb les fletxes del teclat.
+        </p>
+        <nav class="engrunes" aria-label="Fil d'Ariadna">
+          <ol>
+            <li><a href="index.html">Inici</a></li>
+            <li aria-current="page">Galeria</li>
+          </ol>
+        </nav>
+      </div>
+    </section>
+
+    <section class="seccio" id="galeria" aria-labelledby="titol-projectes">
+      <div class="contenidor">
+        <h2 class="seccio__titol" id="titol-projectes">Projectes</h2>
+        <p class="seccio__entrada">
+          De moment n'hi ha dos. A mesura que en tingui més, els aniré afegint aquí.
+        </p>
+
+        <h3 class="grup-galeria" id="grup-portafolis">Portafolis web · 2026</h3>
+        <ul class="galeria">
+          <li>
+            <figure>
+              <a class="galeria__obert" href="imatges/galeria/web-portada.jpg"
+                data-titol="Portada del portafolis"
+                data-text="Captura de la portada del portafolis amb el nom, el rol professional, la disponibilitat i la fotografia de perfil."
+                aria-label="Obrir la captura de la portada del portafolis a pantalla completa">
+                <img src="imatges/galeria/web-portada.jpg"
+                  alt="Captura de la portada del portafolis amb el nom de Kevin Tipán, el rol professional i la foto de perfil"
+                  width="1400" height="897" loading="lazy" decoding="async">
+              </a>
+              <figcaption>
+                <strong>Portada del portafolis</strong>
+                Aquest lloc: HTML, CSS i JavaScript.
+              </figcaption>
+            </figure>
+          </li>
+        </ul>
+
+        <h3 class="grup-galeria" id="grup-xarxa">Xarxa amb VLANs · 2026</h3>
+        <ul class="galeria">
+          <li>
+            <figure>
+              <a class="galeria__obert" href="imatges/galeria/projecte-xarxa-topologia.png"
+                data-titol="Topologia de xarxa amb VLANs"
+                data-text="Topologia del projecte de síntesi de SMX: dues seus unides per routers, switches amb VLANs per a administració, taller, magatzem, logística i servidors, punts d'accés Wi-Fi i els serveis de xarxa."
+                aria-label="Obrir la captura de la topologia de xarxa a pantalla completa">
+                <img src="imatges/galeria/projecte-xarxa-topologia.png"
+                  alt="Captura de la topologia a Cisco Packet Tracer amb dues seus, routers, switches, punts d'accés, servidors i VLANs per a administració, taller, magatzem, logística i servidors"
+                  width="577" height="476" loading="lazy" decoding="async">
+              </a>
+              <figcaption>
+                <strong>Topologia de xarxa amb VLANs</strong>
+                Projecte de síntesi de SMX: VLANs, encaminament, servidors i Wi-Fi.
+              </figcaption>
+            </figure>
+          </li>
+        </ul>
+
+        <p class="galeria__descarrega">
+          <a href="fitxers/topologia-xarxa-vlans.pkt" download>Descarrega el projecte de Packet Tracer</a>
+          <span>(.pkt, 4 MB)</span>
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="peu">
+    <div class="contenidor">
+      <div class="peu__contingut">
+        <div class="peu__bloc">
+          <p class="peu__nom">Kevin Tipán</p>
+          <p>Tècnic en Sistemes Microinformàtics i Xarxes. Estudiant d'ASIX amb perfil de ciberseguretat.</p>
+        </div>
+
+        <div class="peu__bloc">
+          <p class="peu__nom">Navegació</p>
+          <ul class="peu__enllacos">
+            <li><a href="index.html">Inici</a></li>
+            <li><a href="sobre-mi.html">Sobre mi</a></li>
+            <li><a href="projectes.html">Projectes</a></li>
+            <li><a href="galeria.html">Galeria</a></li>
+            <li><a href="contacte.html">Contacte</a></li>
+          </ul>
+        </div>
+
+        <div class="peu__bloc">
+          <p class="peu__nom">Contacte</p>
+          <p><a href="mailto:kevin.tipan891@gmail.com">kevin.tipan891@gmail.com</a></p>
+          <p><a href="tel:+34601374080">+34 601 374 080</a></p>
+          <p>Vilafranca del Penedès (08720), Barcelona</p>
+        </div>
+      </div>
+
+      <p class="peu__legal">
+        © <span id="any-actual">2026</span> Kevin Tipán · Projecte web del mòdul M0373 ·
+        Disseny propi inspirat en la plantilla «Personal» de
+        <a href="https://bootstrapmade.com/" target="_blank" rel="noopener">BootstrapMade</a>.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Visor d'imatges: el contingut el carrega js/main.js a partir de cada enllaç -->
+  <div class="visor" id="visor" role="dialog" aria-modal="true" aria-labelledby="visor-titol"
+    aria-describedby="visor-text" hidden>
+    <button class="visor__tancar" type="button" aria-label="Tancar el visor">&times;</button>
+    <button class="visor__nav visor__nav--anterior" type="button" aria-label="Imatge anterior" hidden>&#8249;</button>
+    <figure class="visor__figura">
+      <img id="visor-imatge"
+        src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="">
+      <figcaption>
+        <strong id="visor-titol"></strong>
+        <span id="visor-text"></span>
+        <span class="visor__comptador" id="visor-comptador"></span>
+      </figcaption>
+    </figure>
+    <button class="visor__nav visor__nav--seguent" type="button" aria-label="Imatge següent" hidden>&#8250;</button>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>

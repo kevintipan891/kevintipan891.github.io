@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacte — Kevin Tipán</title>
+  <meta name="description"
+    content="Formulari de contacte i dades de contacte de Kevin Tipán, tècnic SMX amb experiència de taller i estudiant d'ASIX amb perfil de ciberseguretat, disponible a Vilafranca del Penedès.">
+  <meta name="author" content="Kevin Tipán">
+  <meta name="theme-color" content="#08090a">
+
+  <link rel="icon" href="imatges/favicon.png" type="image/png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <a class="salt-contingut" href="#contingut">Salta al contingut principal</a>
+
+  <header class="capcalera">
+    <div class="contenidor capcalera__contenidor">
+      <a href="index.html" class="logo">Kevin Tipán<span>.</span></a>
+
+      <button class="boto-menu" type="button" aria-expanded="false" aria-controls="navegacio-principal">
+        <span class="boto-menu__barres" aria-hidden="true"></span>
+        <span class="boto-menu__text">Menú</span>
+      </button>
+
+      <nav class="navegacio" id="navegacio-principal" aria-label="Navegació principal">
+        <ul>
+          <li><a href="index.html">Inici</a></li>
+          <li><a href="sobre-mi.html">Sobre mi</a></li>
+          <li><a href="projectes.html">Projectes</a></li>
+          <li><a href="galeria.html">Galeria</a></li>
+          <li><a href="contacte.html" aria-current="page">Contacte</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contingut">
+
+    <!-- ============ Capçalera de la pàgina ============ -->
+    <section class="seccio seccio--capcalera" aria-labelledby="titol-pagina">
+      <div class="contenidor">
+        <p class="seccio__etiqueta">Portafolis · M0373</p>
+        <h1 class="seccio__titol" id="titol-pagina">Contacte</h1>
+        <p class="seccio__entrada">
+          Tens una oferta de feina, una pràctica o un dubte tècnic? Escriu-me o truca'm. Llegeixo el correu
+          cada dia i responc en menys de 48 hores.
+        </p>
+        <nav class="engrunes" aria-label="Fil d'Ariadna">
+          <ol>
+            <li><a href="index.html">Inici</a></li>
+            <li aria-current="page">Contacte</li>
+          </ol>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ============ Formulari i dades de contacte ============ -->
+    <section class="seccio" aria-labelledby="titol-contacte">
+      <div class="contenidor">
+        <h2 class="seccio__titol" id="titol-contacte">Com contactar-me</h2>
+        <p class="seccio__entrada">
+          El formulari serveix per provar la validació HTML5. Si vols resposta segura, escriu al correu o
+          truca al telèfon de la dreta.
+        </p>
+
+        <div class="dues-columnes">
+          <div class="dues-columnes__principal">
+            <h3>Envia'm un missatge</h3>
+            <p>
+              Els camps marcats amb <span class="obligatori">*</span> són obligatoris. El navegador comprova
+              el format abans de deixar enviar el formulari.
+            </p>
+
+            <!-- Formulari de contacte amb validació HTML5 -->
+            <form class="formulari" id="formulari-contacte" action="#" method="post">
+              <div class="camp">
+                <label for="nom">Nom i cognoms <span class="obligatori" aria-hidden="true">*</span></label>
+                <input type="text" id="nom" name="nom" required minlength="3" maxlength="60"
+                  pattern="[A-Za-zÀ-ÖØ-öø-ÿ' \-]{3,60}" autocomplete="name"
+                  placeholder="Per exemple, Marta Puig" aria-describedby="ajuda-nom">
+                <p class="ajuda" id="ajuda-nom">Mínim 3 caràcters. Només lletres, espais, guions i apòstrofs.</p>
+              </div>
+
+              <div class="camp">
+                <label for="correu">Adreça electrònica <span class="obligatori" aria-hidden="true">*</span></label>
+                <input type="email" id="correu" name="correu" required maxlength="120" autocomplete="email"
+                  placeholder="nom@exemple.com" aria-describedby="ajuda-correu">
+                <p class="ajuda" id="ajuda-correu">Ha de tenir el format nom@domini.</p>
+              </div>
+
+              <div class="camp camp--complet">
+                <label for="assumpte">Assumpte <span class="obligatori" aria-hidden="true">*</span></label>
+                <input type="text" id="assumpte" name="assumpte" required minlength="5" maxlength="80"
+                  placeholder="Oferta de tècnic junior, dubte sobre el perfil..." aria-describedby="ajuda-assumpte">
+                <p class="ajuda" id="ajuda-assumpte">Entre 5 i 80 caràcters.</p>
+              </div>
+
+              <div class="camp camp--complet">
+                <label for="missatge">Missatge <span class="obligatori" aria-hidden="true">*</span></label>
+                <textarea id="missatge" name="missatge" required minlength="20" maxlength="800" rows="6"
+                  placeholder="Explica'm breument què necessites i com et puc ajudar."
+                  aria-describedby="ajuda-missatge"></textarea>
+                <p class="ajuda" id="ajuda-missatge">Entre 20 i 800 caràcters.</p>
+              </div>
+
+              <div class="camp camp--complet">
+                <button class="boto boto--principal" type="submit">Enviar el missatge</button>
+              </div>
+            </form>
+
+            <!-- Missatge que mostra el JavaScript quan el formulari és correcte -->
+            <p class="missatge-enviat" id="missatge-enviat" role="status" tabindex="-1"></p>
+
+            <p class="nota">
+              <strong>Formulari demostratiu:</strong> no hi ha cap servei d'enviament connectat. El navegador
+              valida les dades i el JavaScript només ho confirma; no surt cap correu. Per contactar de
+              veritat, fes servir el correu o el telèfon.
+            </p>
+          </div>
+
+          <!-- Dades de contacte -->
+          <aside class="dues-columnes__lateral" aria-labelledby="titol-dades">
+            <h3 id="titol-dades">On em pots trobar</h3>
+            <ul class="dades-contacte">
+              <li>
+                <span class="dades-contacte__etiqueta">Correu electrònic</span>
+                <a href="mailto:kevin.tipan891@gmail.com">kevin.tipan891@gmail.com</a>
+              </li>
+              <li>
+                <span class="dades-contacte__etiqueta">Telèfon</span>
+                <a href="tel:+34601374080">+34 601 374 080</a>
+              </li>
+              <li>
+                <span class="dades-contacte__etiqueta">Ubicació</span>
+                <span class="valor">Vilafranca del Penedès (08720), Barcelona</span>
+              </li>
+            </ul>
+
+            <p class="dades-contacte__accio">
+              <a class="boto boto--secundari" href="cv.html">Veure el currículum</a>
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="peu">
+    <div class="contenidor">
+      <div class="peu__contingut">
+        <div class="peu__bloc">
+          <p class="peu__nom">Kevin Tipán</p>
+          <p>Tècnic en Sistemes Microinformàtics i Xarxes. Estudiant d'ASIX amb perfil de ciberseguretat.</p>
+        </div>
+
+        <div class="peu__bloc">
+          <p class="peu__nom">Navegació</p>
+          <ul class="peu__enllacos">
+            <li><a href="index.html">Inici</a></li>
+            <li><a href="sobre-mi.html">Sobre mi</a></li>
+            <li><a href="projectes.html">Projectes</a></li>
+            <li><a href="galeria.html">Galeria</a></li>
+            <li><a href="contacte.html">Contacte</a></li>
+          </ul>
+        </div>
+
+        <div class="peu__bloc">
+          <p class="peu__nom">Contacte</p>
+          <p><a href="mailto:kevin.tipan891@gmail.com">kevin.tipan891@gmail.com</a></p>
+          <p><a href="tel:+34601374080">+34 601 374 080</a></p>
+          <p>Vilafranca del Penedès (08720), Barcelona</p>
+        </div>
+      </div>
+
+      <p class="peu__legal">
+        © <span id="any-actual">2026</span> Kevin Tipán · Projecte web del mòdul M0373 ·
+        Disseny propi inspirat en la plantilla «Personal» de
+        <a href="https://bootstrapmade.com/" target="_blank" rel="noopener">BootstrapMade</a>.
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
